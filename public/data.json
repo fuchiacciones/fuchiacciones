@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28 17:23 UTC",
+  "generated_at": "2026-11-29 17:27 UTC",
   "universe_count": 95,
   "available_count": 95,
   "periods": [
@@ -114,20 +114,20 @@
     {
       "name": "Oro",
       "ticker": "GC=F",
-      "last": 3639.60009765625,
+      "last": 3668.5,
       "returns": {
-        "30": -12.721517171689968,
-        "60": -17.555384017942067,
-        "90": -12.338924751011138,
-        "120": -16.587977744114614,
-        "365": 6.83026217331526
+        "30": -12.028490585589724,
+        "60": -16.900740297005868,
+        "90": -11.642860225769669,
+        "120": -15.925652424626325,
+        "365": 7.678537824850218
       },
-      "ret30": -12.721517171689968,
-      "vol_ratio": 1.1166559438815749,
-      "ma20": 3851.7899780273438,
-      "ma50": 4049.1979833984374,
-      "ma200": 4415.680495605468,
-      "z30": -1.8967247722136265,
+      "ret30": -12.028490585589724,
+      "vol_ratio": 1.137821966671013,
+      "ma20": 3853.234973144531,
+      "ma50": 4049.7759814453125,
+      "ma200": 4415.824995117187,
+      "z30": -1.8129500544605386,
       "technical_score": -7.0,
       "observations": 502
     },
@@ -143,7 +143,7 @@
         "365": 11.01016287595975
       },
       "ret30": -15.198529349922952,
-      "vol_ratio": 0.8646157640585852,
+      "vol_ratio": 0.863545174479806,
       "ma20": 87.70100021362305,
       "ma50": 92.49740020751953,
       "ma200": 88.6556501197815,
@@ -194,25 +194,106 @@
     {
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "last": 59508.30859375,
+      "last": 59782.01953125,
       "returns": {
-        "30": -23.486692501035133,
-        "60": -28.836905581272067,
-        "90": -23.380751638921048,
-        "120": -5.262283664894952,
-        "365": -34.54818603661594
+        "30": -22.56035625016002,
+        "60": -28.45091110308443,
+        "90": -23.89171219064622,
+        "120": -4.750068617157344,
+        "365": -34.19827973540344
       },
-      "ret30": -23.486692501035133,
-      "vol_ratio": 1.178830816884459,
-      "ma20": 64391.6642578125,
-      "ma50": 73781.587265625,
-      "ma200": 71706.08232421875,
-      "z30": -1.8723086528164963,
+      "ret30": -22.56035625016002,
+      "vol_ratio": 1.1288493506596016,
+      "ma20": 63610.2634765625,
+      "ma50": 73315.245390625,
+      "ma200": 71607.67240234376,
+      "z30": -1.7890031118367353,
       "technical_score": -9.0,
       "observations": 731
     }
   ],
-  "calendar": [],
+  "calendar": [
+    {
+      "date": "01/12 05:00 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "Core CPI Flash Estimate y/y",
+      "forecast": "2.6%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "01/12 05:00 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "CPI Flash Estimate y/y",
+      "forecast": "3.8%",
+      "previous": "4.0%"
+    },
+    {
+      "date": "01/12 10:00 UTC",
+      "country": "USD",
+      "impact": "Medium",
+      "title": "ISM Manufacturing PMI",
+      "forecast": "55.2",
+      "previous": "55.5"
+    },
+    {
+      "date": "01/12 10:00 UTC",
+      "country": "USD",
+      "impact": "Medium",
+      "title": "JOLTS Job Openings",
+      "forecast": "7.49M",
+      "previous": "7.52M"
+    },
+    {
+      "date": "02/12 03:40 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "29/11 20:05 UTC",
+      "country": "JPY",
+      "impact": "High",
+      "title": "BOJ Gov Ueda Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "30/11 02:29 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "German Prelim CPI m/m",
+      "forecast": "-0.3%",
+      "previous": "-0.2%"
+    },
+    {
+      "date": "30/11 08:30 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "GDP m/m",
+      "forecast": "-0.1%",
+      "previous": "0.0%"
+    },
+    {
+      "date": "30/11 09:30 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "30/11 11:30 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
   "news": [],
   "results": [
     {
