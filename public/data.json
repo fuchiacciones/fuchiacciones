@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 17:46 UTC",
+  "generated_at": "2026-12-06 17:40 UTC",
   "universe_count": 95,
   "available_count": 95,
   "periods": [
@@ -123,13 +123,13 @@
         "365": 13.167417615777843
       },
       "ret30": -6.8244473495252755,
-      "vol_ratio": 1.1982354497382606,
+      "vol_ratio": 1.1927586291161418,
       "ma20": 3778.37998046875,
       "ma50": 3983.709990234375,
       "ma200": 4383.778997802734,
-      "z30": -1.1458518873840355,
+      "z30": -1.1442956382789906,
       "technical_score": -5.0,
-      "observations": 503
+      "observations": 502
     },
     {
       "name": "WTI",
@@ -143,13 +143,13 @@
         "365": 28.080720688704485
       },
       "ret30": -16.40695636326932,
-      "vol_ratio": 0.9049730740371275,
+      "vol_ratio": 0.9057638224749729,
       "ma20": 85.10100059509277,
       "ma50": 91.41480026245117,
       "ma200": 89.17380012512207,
-      "z30": -1.1626585300323815,
+      "z30": -1.160652016466996,
       "technical_score": -5.0,
-      "observations": 503
+      "observations": 502
     },
     {
       "name": "DXY",
@@ -167,9 +167,9 @@
       "ma20": 103.69900054931641,
       "ma50": 102.61440032958984,
       "ma200": 100.33370021820069,
-      "z30": 1.7039353120049872,
+      "z30": 1.7073577955571482,
       "technical_score": 9.0,
-      "observations": 503
+      "observations": 502
     },
     {
       "name": "Treasury 10Y",
@@ -194,25 +194,74 @@
     {
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "last": 44721.46875,
+      "last": 46548.33984375,
       "returns": {
-        "30": -41.11111751218445,
-        "60": -47.72937956244371,
-        "90": -44.34170172971663,
-        "120": -31.070689249397134,
-        "365": -49.96913465062198
+        "30": -38.54755560946314,
+        "60": -44.10348822471679,
+        "90": -41.164331895008786,
+        "120": -28.28200606658803,
+        "365": -47.85806937056396
       },
-      "ret30": -41.11111751218445,
-      "vol_ratio": 1.4725331397170145,
-      "ma20": 58826.9337890625,
-      "ma50": 69861.2740625,
-      "ma200": 70865.97515625,
-      "z30": -3.2069727095495715,
+      "ret30": -38.54755560946314,
+      "vol_ratio": 1.4685059566539767,
+      "ma20": 57826.401953125,
+      "ma50": 69130.535234375,
+      "ma200": 70702.91232421875,
+      "z30": -2.9752634325806877,
       "technical_score": -9.0,
       "observations": 731
     }
   ],
-  "calendar": [],
+  "calendar": [
+    {
+      "date": "07/12 04:15 UTC",
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "BOE Gov Bailey Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "07/12 08:30 UTC",
+      "country": "EUR",
+      "impact": "High",
+      "title": "ECB President-Designate Hernandez de Cos Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "09/12 04:10 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "ECB President Lagarde Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "09/12 09:45 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "BOC Rate Statement",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "09/12 09:45 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "Overnight Rate",
+      "forecast": "2.75%",
+      "previous": "2.50%"
+    },
+    {
+      "date": "09/12 10:30 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "BOC Press Conference",
+      "forecast": "",
+      "previous": ""
+    }
+  ],
   "news": [],
   "results": [
     {
