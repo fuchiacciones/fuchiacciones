@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13 00:54 UTC",
+  "generated_at": "2026-12-14 00:34 UTC",
   "universe_count": 95,
   "available_count": 95,
   "periods": [
@@ -114,60 +114,60 @@
     {
       "name": "Oro",
       "ticker": "GC=F",
-      "last": 3743.699951171875,
+      "last": 3764.0,
       "returns": {
-        "30": -7.136477604333269,
-        "60": -14.910112394465802,
-        "90": -13.042372448834927,
-        "120": -9.77731625584507,
-        "365": 11.429592093962416
+        "30": -3.4599478243249493,
+        "60": -14.935928878158112,
+        "90": -12.456974730003623,
+        "120": -6.106566699421345,
+        "365": 12.596850338265032
       },
-      "ret30": -7.136477604333269,
-      "vol_ratio": 1.249526517661068,
-      "ma20": 3716.7699951171876,
-      "ma50": 3940.00798828125,
-      "ma200": 4348.628997802734,
-      "z30": -1.1644211234769004,
+      "ret30": -3.4599478243249493,
+      "vol_ratio": 1.173654245146184,
+      "ma20": 3710.654992675781,
+      "ma50": 3932.0419921875,
+      "ma200": 4341.209498291016,
+      "z30": -0.7225329808525368,
       "technical_score": -5.0,
       "observations": 503
     },
     {
       "name": "WTI",
       "ticker": "CL=F",
-      "last": 77.19999694824219,
+      "last": 77.44000244140625,
       "returns": {
-        "30": -24.313728482115504,
-        "60": -24.246890222666618,
-        "90": 2.632272926624335,
-        "120": 5.4500722765557175,
-        "365": 14.455152618437728
+        "30": -25.62427929445249,
+        "60": -22.791625039687304,
+        "90": 0.19407623767897508,
+        "120": 10.09383917140041,
+        "365": 15.582093196128731
       },
-      "ret30": -24.313728482115504,
-      "vol_ratio": 0.8979814886498924,
-      "ma20": 83.4015007019043,
-      "ma50": 90.36120025634766,
-      "ma200": 89.55400016784668,
-      "z30": -1.6140043128711101,
+      "ret30": -25.62427929445249,
+      "vol_ratio": 0.849839391811665,
+      "ma20": 82.84550094604492,
+      "ma50": 90.08780029296875,
+      "ma200": 89.60610019683838,
+      "z30": -1.6847606313791328,
       "technical_score": -3.0,
       "observations": 503
     },
     {
       "name": "DXY",
       "ticker": "DX-Y.NYB",
-      "last": 105.51000213623047,
+      "last": 105.47100067138672,
       "returns": {
-        "30": 3.4006283708050145,
-        "60": 5.278388396621314,
-        "90": 5.8380976550231,
-        "120": 4.042992136931556,
-        "365": 8.975420851887073
+        "30": 3.52473843225225,
+        "60": 5.239472547121515,
+        "90": 5.502650178566149,
+        "120": 3.7998228893247443,
+        "365": 8.980163258639152
       },
-      "ret30": 3.4006283708050145,
+      "ret30": 3.52473843225225,
       "vol_ratio": 0.0,
-      "ma20": 104.34650001525878,
-      "ma50": 102.97680038452148,
-      "ma200": 100.5154002380371,
-      "z30": 1.761129556096392,
+      "ma20": 104.44954986572266,
+      "ma50": 103.0476203918457,
+      "ma200": 100.55470523834228,
+      "z30": 1.8122995362658865,
       "technical_score": 9.0,
       "observations": 503
     },
@@ -194,25 +194,170 @@
     {
       "name": "Bitcoin",
       "ticker": "BTC-USD",
-      "last": 47716.9296875,
+      "last": 47746.48046875,
       "returns": {
-        "30": -33.116142314304795,
-        "60": -42.575536546217364,
-        "90": -37.89943432238459,
-        "120": -24.22948820947004,
-        "365": -47.140012391587675
+        "30": -30.04104210358467,
+        "60": -41.46024822416171,
+        "90": -38.91451629814272,
+        "120": -24.24118144867935,
+        "365": -47.123851522312876
       },
-      "ret30": -33.116142314304795,
-      "vol_ratio": 1.574163025593697,
-      "ma20": 53659.7861328125,
-      "ma50": 64996.445390625,
-      "ma200": 69836.50294921875,
-      "z30": -2.443580400808196,
+      "ret30": -30.04104210358467,
+      "vol_ratio": 1.5211996677104243,
+      "ma20": 52980.817578125,
+      "ma50": 64333.2609375,
+      "ma200": 69702.9375,
+      "z30": -2.1964794324657695,
       "technical_score": -10.0,
       "observations": 730
     }
   ],
-  "calendar": [],
+  "calendar": [
+    {
+      "date": "14/12 08:30 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "CPI m/m",
+      "forecast": "-0.4%",
+      "previous": "0.2%"
+    },
+    {
+      "date": "14/12 08:30 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "Median CPI y/y",
+      "forecast": "2.1%",
+      "previous": "2.0%"
+    },
+    {
+      "date": "14/12 08:30 UTC",
+      "country": "CAD",
+      "impact": "High",
+      "title": "Trimmed CPI y/y",
+      "forecast": "1.9%",
+      "previous": "1.8%"
+    },
+    {
+      "date": "14/12 08:30 UTC",
+      "country": "CAD",
+      "impact": "Medium",
+      "title": "Common CPI y/y",
+      "forecast": "2.6%",
+      "previous": "2.5%"
+    },
+    {
+      "date": "15/12 02:00 UTC",
+      "country": "GBP",
+      "impact": "High",
+      "title": "Unemployment Rate",
+      "forecast": "4.6%",
+      "previous": "4.6%"
+    },
+    {
+      "date": "15/12 02:00 UTC",
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "Average Earnings Index 3m/y",
+      "forecast": "3.4%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "15/12 08:30 UTC",
+      "country": "USD",
+      "impact": "High",
+      "title": "Core PPI m/m",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "15/12 08:30 UTC",
+      "country": "USD",
+      "impact": "High",
+      "title": "PPI m/m",
+      "forecast": "-0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "date": "15/12 14:20 UTC",
+      "country": "CAD",
+      "impact": "Medium",
+      "title": "BOC Gov Macklem Speaks",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "date": "16/12 02:00 UTC",
+      "country": "GBP",
+      "impact": "High",
+      "title": "CPI y/y",
+      "forecast": "3.7%",
+      "previous": "3.6%"
+    },
+    {
+      "date": "16/12 03:15 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "French Flash Manufacturing PMI",
+      "forecast": "48.0",
+      "previous": "47.9"
+    },
+    {
+      "date": "16/12 03:15 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "French Flash Services PMI",
+      "forecast": "48.1",
+      "previous": "46.6"
+    },
+    {
+      "date": "16/12 03:30 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "German Flash Manufacturing PMI",
+      "forecast": "54.8",
+      "previous": "55.0"
+    },
+    {
+      "date": "16/12 03:30 UTC",
+      "country": "EUR",
+      "impact": "Medium",
+      "title": "German Flash Services PMI",
+      "forecast": "54.7",
+      "previous": "54.0"
+    },
+    {
+      "date": "16/12 04:30 UTC",
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "Flash Manufacturing PMI",
+      "forecast": "52.9",
+      "previous": "52.7"
+    },
+    {
+      "date": "16/12 04:30 UTC",
+      "country": "GBP",
+      "impact": "Medium",
+      "title": "Flash Services PMI",
+      "forecast": "53.0",
+      "previous": "52.0"
+    },
+    {
+      "date": "16/12 08:30 UTC",
+      "country": "USD",
+      "impact": "High",
+      "title": "Core Retail Sales m/m",
+      "forecast": "-0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "date": "16/12 08:30 UTC",
+      "country": "USD",
+      "impact": "High",
+      "title": "Retail Sales m/m",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    }
+  ],
   "news": [],
   "results": [
     {
